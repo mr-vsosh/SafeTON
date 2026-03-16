@@ -1,0 +1,18 @@
+.wrap {
+    margin: 0 auto;
+    max-width: 370px;
+}
+
+.assetsMeta {
+  margin-top: 12px;
+  font-family: 'Rubik', sans-serif;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+@media (max-width: 640px) {
+  .wrap {
+  }
+}
+
+

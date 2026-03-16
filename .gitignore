@@ -1,0 +1,43 @@
+# dependencies
+node_modules
+
+# output
+out
+output
+dist
+*.tgz
+
+# code coverage
+coverage
+*.lcov
+
+# logs
+logs
+_.log
+report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
+
+# dotenv environment variable files
+.env
+.env.*
+.env.local
+
+# caches
+.eslintcache
+.cache
+*.tsbuildinfo
+
+# IDEs
+.idea
+.cursor
+.vscode
+.claude
+
+# temporary
+tmp
+
+# documents
+*.pdf
+*.docx
+
+# Finder (MacOS)
+.DS_Store

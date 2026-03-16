@@ -1,0 +1,154 @@
+.button {
+  display: flex;
+  background: #E8F9FE;
+  border-radius: 23px;
+  height: 44px;
+  width: 100%;
+  font-family: 'Rubik', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 24px;
+  align-items: center;
+  justify-content: center;
+  color: #000000;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  border: none;
+  outline: none;
+  padding: 0;
+}
+
+.button:focus-visible {
+  outline: 2px solid #326DF3;
+  outline-offset: 2px;
+}
+
+.button:hover {
+  opacity: 0.8;
+}
+
+.button:active {
+  opacity: 0.6;
+}
+
+.icon {
+  width: 28px;
+  height: 28px;
+  margin-right: 4px;
+}
+
+.primary {
+  background: #E8F9FE;
+}
+
+.secondary {
+  background: transparent;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.button:disabled:hover {
+  opacity: 0.5;
+}
+
+.setupButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 52px;
+  width: 100%;
+  font-family: 'Rubik', sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: none;
+  outline: none;
+  padding: 0 24px;
+  border-radius: 14px;
+  position: relative;
+  overflow: hidden;
+}
+
+.setupButton::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.2) 0%, transparent 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.setupButton:hover::before {
+  opacity: 1;
+}
+
+.setupButton:focus-visible {
+  outline: 2px solid #0088cc;
+  outline-offset: 2px;
+}
+
+.setupButton:active {
+  opacity: 0.9;
+}
+
+.setupButton.primary {
+  background: linear-gradient(135deg, #0088cc 0%, #0066aa 100%);
+  color: #ffffff;
+  box-shadow: 
+    0 4px 12px rgba(0, 136, 204, 0.25),
+    0 0 0 0 rgba(0, 136, 204, 0.1);
+}
+
+.setupButton.primary:hover:not(:disabled) {
+  box-shadow: 
+    0 6px 16px rgba(0, 136, 204, 0.35),
+    0 0 0 4px rgba(0, 136, 204, 0.1);
+}
+
+.setupButton.primary:active:not(:disabled) {
+  box-shadow: 
+    0 2px 8px rgba(0, 136, 204, 0.25),
+    0 0 0 0 rgba(0, 136, 204, 0.1);
+}
+
+.setupButton.secondary {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  border: 2px solid var(--border);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 4px var(--shadow);
+}
+
+.setupButton.secondary:hover:not(:disabled) {
+  background: var(--bg-hover);
+  border-color: var(--accent);
+  box-shadow: 
+    0 4px 12px var(--shadow-hover),
+    0 0 0 0 rgba(0, 136, 204, 0.1);
+}
+
+.setupButton.secondary:active:not(:disabled) {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+.setupButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+.setupButton:disabled:hover {
+  opacity: 0.5;
+  transform: none !important;
+  box-shadow: inherit;
+}
+

@@ -1,0 +1,31 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  position: relative;
+}
+
+.image {
+  border-radius: 12px;
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+}
+
+.loading,
+.error {
+  padding: 20px;
+  text-align: center;
+  font-family: 'Rubik', sans-serif;
+  color: #929BA5;
+  font-size: 14px;
+}
+
+.error {
+  color: #ff4444;
+}
+
+

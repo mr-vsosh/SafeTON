@@ -1,0 +1,141 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+  padding: 24px;
+  background: var(--bg-primary);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  opacity: 0.9;
+}
+
+.steps {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  position: relative;
+}
+
+.stepWrapper {
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 3px solid;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.stepNumber {
+  font-size: 18px;
+  font-weight: 700;
+  font-family: 'Rubik', sans-serif;
+  transition: all 0.3s ease;
+}
+
+.checkIcon {
+  width: 26px;
+  height: 26px;
+  stroke-width: 3;
+}
+
+.step.active {
+  background: linear-gradient(135deg, #0088cc 0%, #0066aa 100%);
+  color: #ffffff;
+  border-color: #0088cc;
+  box-shadow: 
+    0 4px 12px rgba(0, 136, 204, 0.25),
+    0 0 0 4px rgba(0, 136, 204, 0.1);
+  transform: scale(1.05);
+}
+
+.step.active .stepNumber {
+  color: #ffffff;
+}
+
+.step.complete {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: #ffffff;
+  border-color: #10b981;
+  box-shadow: 
+    0 4px 12px rgba(16, 185, 129, 0.25),
+    0 0 0 4px rgba(16, 185, 129, 0.1);
+}
+
+.step.inactive {
+  background: var(--bg-secondary);
+  color: var(--text-tertiary);
+  border-color: var(--border);
+  box-shadow: 0 2px 4px var(--shadow);
+}
+
+.step.inactive .stepNumber {
+  color: var(--text-tertiary);
+}
+
+.connector {
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--border) 0%, var(--border-hover) 100%);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 2px;
+  position: relative;
+  overflow: hidden;
+}
+
+.connector::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  background: linear-gradient(90deg, #10b981 0%, #059669 100%);
+  transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.connector.complete {
+  background: linear-gradient(90deg, #10b981 0%, #059669 100%);
+}
+
+.connector.complete::before {
+  width: 100%;
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 20px 16px;
+    border-radius: 16px;
+  }
+  
+  .step {
+    width: 44px;
+    height: 44px;
+  }
+  
+  .stepNumber {
+    font-size: 16px;
+  }
+  
+  .checkIcon {
+    width: 24px;
+    height: 24px;
+  }
+  
+  .connector {
+    width: 60px;
+  }
+}
+

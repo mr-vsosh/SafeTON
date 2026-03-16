@@ -1,0 +1,97 @@
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+html {
+	font-family: 'Rubik', sans-serif;
+}
+
+:root {
+	--bg-primary: #ffffff;
+	--bg-secondary: #f9fafb;
+	--bg-tertiary: #f3f4f6;
+	--bg-hover: #f1f5f9;
+	--text-primary: #0f172a;
+	--text-secondary: #64748b;
+	--text-tertiary: #94a3b8;
+	--border: #e2e8f0;
+	--border-hover: #cbd5e1;
+	--accent: #0088cc;
+	--accent-hover: #0066aa;
+	--success: #10b981;
+	--error: #ef4444;
+	--shadow: rgba(0, 0, 0, 0.05);
+	--shadow-hover: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme='dark'] {
+	--bg-primary: #0f172a;
+	--bg-secondary: #1e293b;
+	--bg-tertiary: #334155;
+	--bg-hover: #475569;
+	--text-primary: #f1f5f9;
+	--text-secondary: #cbd5e1;
+	--text-tertiary: #94a3b8;
+	--border: #334155;
+	--border-hover: #475569;
+	--accent: #0088cc;
+	--accent-hover: #00aaff;
+	--success: #10b981;
+	--error: #ef4444;
+	--shadow: rgba(0, 0, 0, 0.3);
+	--shadow-hover: rgba(0, 0, 0, 0.4);
+}
+
+body {
+	font-family: 'Rubik', sans-serif;
+	line-height: 1.5;
+	color: var(--text-primary);
+	background: var(--bg-secondary);
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	transition: background-color 0.3s ease, color 0.3s ease;
+}
